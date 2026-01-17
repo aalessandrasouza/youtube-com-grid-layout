@@ -42,10 +42,5 @@ Ce projet a été développé à des fins pédagogiques et pour enrichir mon por
 
 ---
 
-## Licence
-
-Ce projet est sous licence MIT — voir le fichier LICENSE pour plus d’informations.
-
----
 
 N’hésitez pas à me contacter pour toute question ou amélioration !
